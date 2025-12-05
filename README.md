@@ -4,7 +4,7 @@ Proyecto de ciencia de datos que predice la probabilidad de lluvia utilizando da
 
 ## 📋 Descripción del Proyecto
 
-Este proyecto implementa un sistema completo de predicción de lluvia mediante el análisis de variables meteorológicas como temperatura, humedad, presión, velocidad del viento y otras características climáticas. El modelo utiliza datos históricos de 1997 en adelante para entrenar clasificadores de machine learning capaces de predecir la ocurrencia de lluvia.
+Este proyecto implementa un sistema completo de predicción de lluvia **al día siguiente** mediante el análisis de variables meteorológicas como temperatura, humedad, presión, velocidad del viento y otras características climáticas. El modelo utiliza datos históricos de 1997 en adelante para entrenar clasificadores de machine learning capaces de predecir si lloverá o no el día posterior.
 
 ## 🎯 Objetivo
 
